@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ghost Signal | CTF</title>
+  <style>
+    body {background:#09111c;color:#e6fff7;font-family:system-ui,sans-serif;min-height:100vh;display:grid;place-items:center;margin:0}
+    main {max-width:600px;margin:20px;padding:40px;background:#132232;border:1px solid #4fe2ad;border-radius:20px;text-align:center;box-shadow:0 0 50px #00cc9930}
+    h1 {color:#56f2bd} .signal {font-size:70px;padding:24px} p {line-height:1.6} small {color:#9ab6b3}
+  </style>
+</head>
+<body>
+  <main>
+    <div class="signal" aria-label="Satellite">📡</div>
+    <h1>GHOST SIGNAL</h1>
+    <p>A strange transmission was intercepted. The secret is hidden where browsers reveal their secrets.</p>
+    <p>Find the flag and submit it using the format <strong>FLAG{...}</strong>.</p>
+    <small>Tip: Sometimes the message is not what it seems.</small>
+  </main>
+  <!-- signal_payload: RkxBR3tpbnNwZWN0X2RlY29kZV93aW5fMjAyNn0= -->
+</body>
+</html>
